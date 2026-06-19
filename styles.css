@@ -1,0 +1,194 @@
+/* reseteo */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* index poke real */
+
+.pokedex-body {
+  background: radial-gradient(circle, #111, #000);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* cuerpo de la pokedex */
+.pokedex {
+  width: 320px;
+  background: linear-gradient(145deg, #d32f2f, #b71c1c);
+  border-radius: 20px;
+  padding: 15px;
+  box-shadow: 0 0 40px black;
+  border: 4px solid #7f0000;
+}
+
+/* luces superiores */
+.top {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.light {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  box-shadow: 0 0 10px black;
+}
+
+/* controles / efectos */
+.red {
+  background: red;
+  box-shadow: 0 0 10px red;
+}
+
+.yellow {
+  background: yellow;
+  box-shadow: 0 0 10px yellow;
+}
+
+.green {
+  background: lime;
+  box-shadow: 0 0 10px lime;
+}
+
+/* pantalla */
+.screen {
+  background: #cfd8dc;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  min-height: 220px;
+  box-shadow: inset 0 0 10px rgba(0,0,0,0.5);
+}
+
+/* text */
+.screen h2 {
+  margin-bottom: 10px;
+}
+
+/* input */
+.screen input {
+  width: 80%;
+  padding: 8px;
+  border-radius: 10px;
+  border: none;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+/* imagen */
+.screen img {
+  width: 120px;
+  margin: 10px 0;
+}
+
+/* botones */
+button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 10px;
+  background: black;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #333;
+  transform: scale(1.05);
+}
+
+/* controles */
+.controls {
+  margin-top: 10px;
+  text-align: center;
+}
+
+/* lista */
+
+.lista-body {
+  background: linear-gradient(135deg, #1e1e1e, #2c2c2c);
+  color: white;
+}
+
+/* header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background: linear-gradient(90deg, #d32f2f, #b71c1c);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+}
+
+/* titulo */
+.titulo {
+  font-size: 28px;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 5px black;
+}
+
+/* boton para volver */
+.btn-volver {
+  background: black;
+  padding: 10px 15px;
+  border-radius: 10px;
+  color: white;
+  font-weight: bold;
+}
+
+.btn-volver:hover {
+  background: #444;
+}
+
+/* grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 15px;
+  padding: 20px;
+}
+
+/* tarjetas */
+.card {
+  background: linear-gradient(145deg, #2a2a2a, #1a1a1a);
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+  transition: 0.3s;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.6);
+  position: relative;
+}
+
+/* hover */
+.card:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.8);
+}
+
+/* imagen */
+.card img {
+  width: 100px;
+  margin-bottom: 10px;
+}
+
+/* nombre */
+.card p {
+  font-weight: bold;
+  text-transform: capitalize;
+}
+
+/* numero */
+.card::before {
+  content: attr(data-id);
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  font-size: 12px;
+  opacity: 0.6;
+}

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Pokédex</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="pokedex-body">
+
+<div class="pokedex">
+
+  <div class="top">
+    <div class="light red"></div>
+    <div class="light yellow"></div>
+    <div class="light green"></div>
+  </div>
+
+  <div class="screen" id="screen">
+    <h2>Ingresar Pokémon</h2>
+    <input id="numero" type="number" min="1" max="1025" placeholder="Ej: 25">
+    <button onclick="buscarPokemon()">Buscar</button>
+  </div>
+
+  <div class="controls">
+    <button onclick="irLista()">📜 Ver todos</button>
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
